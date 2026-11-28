@@ -3,7 +3,6 @@
 # 在此文件中添加的域名将会被优先匹配，并强制通过国外DNS解析。
 # 每行一个域名，例如：
 # 自定义强制代理域名列表
-000webhost.com
 01.org
 02weqj32.com
 04647.club
@@ -1075,6 +1074,7 @@ ai7995.site
 ai91porn.cc
 aiaa.org
 aiasahi.jp
+aicu.cc
 aidc.com.tw
 aihub.top
 aimei133.com
@@ -1760,7 +1760,7 @@ anime-pictures.net
 anime-tube.pw
 animedao-tv.com
 animegal.net
-animehentaihub.com
+animehentaidtv.com.tw
 animeidhentai.com
 animepornhd.com
 animesex.me
@@ -5207,7 +5207,7 @@ celebforum.co
 celebgramme.com
 celebmasta.live
 celebritygay.com
-celebritymoviearchive.com
+celebritymoviearchive.applecensorship.com
 celebritynakeds.com
 celebrityslips.com
 celebritystorysite.com
@@ -5860,6 +5860,7 @@ colombianas.webcam
 colorfulstage.com
 colorme-repeat.jp
 colorprotechnology.com
+com
 comdotgame.com
 come29.xyz
 comefromchina.com
@@ -6299,6 +6300,7 @@ dandanplay.com
 dandanplay.net
 dandanzan.cc
 danke4china.net
+danmakus.com
 danmarkbeatsbydrdre.com
 danskpornofilm.com
 dansmovies.com
@@ -8767,6 +8769,7 @@ fc2cn.com
 fc2ppv.tv
 fcacebook.com
 fcaebook.com
+fce.gg
 fcebook.com
 fcebookk.com
 fcfacebook.com
@@ -9618,6 +9621,7 @@ full:asahishimbun.sc.omtrdc.net
 full:assets.ppy.sh
 full:audio-ak-spotify-com.akamaized.net
 full:audio4-ak-spotify-com.akamaized.net
+full:aurora-customization-usw2.lithium.com
 full:avatargarenanow-a.akamaihd.net
 full:az764295.vo.msecnd.net
 full:azure.microsoft.com
@@ -12562,6 +12566,7 @@ huaxin-lls.xyz
 huaxin80.com
 huaxinvip.top
 huayuworld.org
+hub.com
 hubblephone.com
 hudatoriq.web.id
 hudson.org
@@ -17876,6 +17881,7 @@ nskbl.ru
 nsloon.com
 nspk.ru
 nstc.org.tw
+nt000webhost.com
 ntc.party
 ntd.com
 ntd.tv
@@ -22232,6 +22238,7 @@ soyjak.party
 soyjak.st
 sp.cool
 spacebattles.com
+spacedesk.net
 spaceexplored.com
 spaceforce.mil
 spacely.com.au
