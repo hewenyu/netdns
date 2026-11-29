@@ -3,6 +3,7 @@
 # 在此文件中添加的域名将会被优先匹配，并强制通过国外DNS解析。
 # 每行一个域名，例如：
 # 自定义强制代理域名列表
+000webhost.com
 01.org
 02weqj32.com
 04647.club
@@ -1760,7 +1761,7 @@ anime-pictures.net
 anime-tube.pw
 animedao-tv.com
 animegal.net
-animehentaidtv.com.tw
+animehentaihub.com
 animeidhentai.com
 animepornhd.com
 animesex.me
@@ -5207,7 +5208,7 @@ celebforum.co
 celebgramme.com
 celebmasta.live
 celebritygay.com
-celebritymoviearchive.applecensorship.com
+celebritymoviearchive.com
 celebritynakeds.com
 celebrityslips.com
 celebritystorysite.com
@@ -5860,7 +5861,6 @@ colombianas.webcam
 colorfulstage.com
 colorme-repeat.jp
 colorprotechnology.com
-com
 comdotgame.com
 come29.xyz
 comefromchina.com
@@ -12566,7 +12566,6 @@ huaxin-lls.xyz
 huaxin80.com
 huaxinvip.top
 huayuworld.org
-hub.com
 hubblephone.com
 hudatoriq.web.id
 hudson.org
@@ -17881,7 +17880,6 @@ nskbl.ru
 nsloon.com
 nspk.ru
 nstc.org.tw
-nt000webhost.com
 ntc.party
 ntd.com
 ntd.tv
