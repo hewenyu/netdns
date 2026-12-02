@@ -3,7 +3,6 @@
 # 在此文件中添加的域名将会被优先匹配，并强制通过国内DNS解析。
 # 每行一个域名，例如：
 # 自定义强制直连域名列表
-.cdn-apple.com
 0.zone
 00.net
 000.link
@@ -1502,8 +1501,6 @@
 123hala.com
 123hao.com
 123huaiyun.com
-123juzi.com
-123juzi.net
 123kanfang.com
 123langlang.com
 123lm.com
@@ -8543,6 +8540,7 @@
 95xiu.com
 95ye.com
 95yijing.com
+95ykf.com
 960123.com
 960638.com
 96090090.com
@@ -19780,6 +19778,7 @@ chatnos.com
 chatopera.com
 chatppt.com
 chatqp.net
+chatterflycdn.com
 chatvgx.com
 chatyygpt.com
 chawo.com
@@ -20806,6 +20805,7 @@ chinahorse.org
 chinahosesupply.com
 chinahotelgz.com
 chinahpa.org
+chinahpsy.com
 chinahqjjw.com
 chinahr.com
 chinahrt.com
@@ -34818,6 +34818,7 @@ fulitec.com
 fuliti.com
 fuliw.net
 full-way.com
+full:265.com
 full:2mdn-cn.net
 full:2mdn.net
 full:a1.mzstatic.com
@@ -35319,7 +35320,6 @@ full:store.apple.com.edgekey.net
 full:store.apple.com.edgekey.net.globalredir.akadns.net
 full:store.storeimages.apple.com.akadns.net
 full:store.storeimages.cdn-apple.com
-full:store.storeimagesfull:265.com
 full:storecorefulfillment.download.prss.microsoft.com
 full:storeedge.microsoft.com
 full:storeedgefd.dsx.mp.microsoft.com
@@ -64093,6 +64093,7 @@ meiyue.com
 meiyujt.net
 meiyuko.com
 meiyuwang.com
+meizgd.com
 meizhan.com
 meizhandian.com
 meizhanggui.cc
@@ -73515,7 +73516,9 @@ qifeizn.com
 qifeng-safety.com
 qifeng.com
 qifenxiao.com
+qifu.com
 qifu.me
+qifu.tech
 qifuip.com
 qigonggate.com
 qigongworld.net
@@ -83655,6 +83658,7 @@ stylechina.com
 styles-sys.com
 stzc.com
 stztz.com
+stzy.com
 stzzx.com
 su-jiao.com
 su-long.com
@@ -91481,6 +91485,7 @@ victorybio.com
 viczz.com
 vid12060hl.com
 viday.org
+vidda.tv
 videaba.com
 videasoft.com
 video-study.com

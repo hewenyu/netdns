@@ -1,4 +1,4 @@
-# another-proxy.net 000webhost.com
+# another-proxy.net applecensorship.com
 # example-proxy.com
 # 在此文件中添加的域名将会被优先匹配，并强制通过国外DNS解析。
 # 每行一个域名，例如：
@@ -1355,6 +1355,7 @@ alibabacloud.com.hk
 alibabacloud.com.my
 alibabacloud.com.sg
 alibabacloud.com.tw
+alibabacloudsso.com
 alicloud.com
 alienware.ae
 alienware.at
@@ -6269,7 +6270,7 @@ dagfs.com
 dahl.su
 dahlmessenger.com
 daidostup.ru
-daiichibank.co.jp
+daiichib000webhost.com
 dailybasis.com
 dailym.ai
 dailymail.co.uk
@@ -7331,7 +7332,6 @@ dtci.co
 dtci.technology
 dtiblog.com
 dtic.mil
-dtv.com.tw
 dtv2009offers.com
 dtvce.com
 dualeotruyen1s.com
@@ -7409,7 +7409,7 @@ durex.cz
 durex.de
 durex.dk
 durex.ee
-durex.es
+durex.esczz.com
 durex.fi
 durex.fr
 durex.hu
@@ -9610,7 +9610,6 @@ full:api.viu.now.com
 full:apkmirror.disqus.com
 full:apl-hamivideo.cdn.hinet.net
 full:apple-tv-plus-press.apple.com
-full:apple.com.akadns.net
 full:appleworldwidedeveloper.hb-api.omtrdc.net
 full:appleworldwidedeveloper.sc.omtrdc.net
 full:appsgenaiserver-pa.clients.google.com
@@ -9662,7 +9661,6 @@ full:clients1.google.com
 full:cloudaicompanion.googleapis.com
 full:cloudcode-pa.googleapis.com
 full:cloudsync-prod.s3.amazonaws.com
-full:configuration-lb.ls-apple.com.akadns.net
 full:copilot-proxy.githubusercontent.com
 full:copilot-telemetry-service.githubusercontent.com
 full:copilot-telemetry.githubusercontent.com
@@ -9975,7 +9973,6 @@ full:psg-int-eastus.cloudapp.net
 full:pubg1.battleye.com
 full:public-us-pingsx.api.clonoth.com
 full:publicca.googleapis.com
-full:push-apple.com.akadns.net
 full:pvr-hamivideo.cdn.hinet.net
 full:q676790b.pmhcjk.com
 full:qualcomm.sc.omtrdc.net
@@ -10328,7 +10325,6 @@ full:wwis-dubc1-vip96.adobe.com
 full:wwis-dubc1-vip97.adobe.com
 full:wwis-dubc1-vip98.adobe.com
 full:wwis-dubc1-vip99.adobe.com
-full:www-cdn.icloud.com.akadns.net
 full:www.microsoft.com
 full:www.quora.com.cdn.cloudflare.net
 full:xtls.github.io
@@ -10414,6 +10410,7 @@ futunn.com
 futuoa.com
 future-cs.ru
 futuremessage.org
+futuremessagshidden.com
 futureofbritishmanufacturing.com
 futureofbusinesssurvey.org
 futureofmaktingthings.com
@@ -10888,6 +10885,7 @@ gittigidiyorsikayet.com
 givemebuzzsaw.com
 gizlen.net
 gizmoxxx.com
+gjank.co.jp
 gjczz.com
 gladporn.com
 glam0ur.com
@@ -13772,6 +13770,7 @@ istent.co.kr
 istorytell.com
 istripper.com
 isupportuyghurs.org
+it
 it-katok.ru
 it-picnic.ru
 it-piknik.ru
@@ -15197,7 +15196,7 @@ lrfdsoftware.com
 lrfz.com
 lrip.org
 lrysgee.xyz
-lsawards.com
+lsawards.comm
 lsd.org.hk
 lsj2.shop
 lsj40.xyz
@@ -17881,7 +17880,6 @@ nskbl.ru
 nsloon.com
 nspk.ru
 nstc.org.tw
-ntapplecensorship.com
 ntc.party
 ntd.com
 ntd.tv
@@ -19931,6 +19929,7 @@ ptt.cc
 ptt.sex
 ptt2.cc
 ptt3.cc
+pttgame.coe.org
 pttgame.com
 ptwxz.com
 ptzwx.com
