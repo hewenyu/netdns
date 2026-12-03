@@ -1,4 +1,4 @@
-# another-direct.net full:a1.mzstatic.com
+# another-direct.net full:265.com
 # example-direct.com
 # 在此文件中添加的域名将会被优先匹配，并强制通过国内DNS解析。
 # 每行一个域名，例如：
@@ -34818,7 +34818,6 @@ fulitec.com
 fuliti.com
 fuliw.net
 full-way.com
-full:265.com
 full:2mdn-cn.net
 full:2mdn.net
 full:a1.mzstatic.com
@@ -36697,6 +36696,7 @@ gdokpackaging.com
 gdolai.com
 gdou.com
 gdpace.com
+gdpass.com
 gdpcdz.com
 gdpdd.com
 gdpengquan.com
@@ -41690,6 +41690,7 @@ gzmould.com
 gzmpc.com
 gzmri.com
 gzmstech.com
+gzmtr.cc
 gzmtr.com
 gzmtrticket.com
 gzmylike.com
@@ -79913,6 +79914,7 @@ shenzheninvestment.com
 shenzhenjgw.com
 shenzhenlianhua.com
 shenzhenmakerfaire.com
+shenzhenmc.com
 shenzhenshouxin.com
 shenzhenshuixie.com
 shenzhentong.com
@@ -103779,6 +103781,7 @@ yoyojlb.com
 yoyokko.com
 yoyoogo.com
 yoyosc.com
+yoyoticket.com
 yoyotown.com
 yoyou.com
 yoytang.com
