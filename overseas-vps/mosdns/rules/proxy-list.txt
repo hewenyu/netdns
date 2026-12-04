@@ -1,4 +1,4 @@
-# another-proxy.net applecensorship.com
+# another-proxy.net 000webhost.com
 # example-proxy.com
 # 在此文件中添加的域名将会被优先匹配，并强制通过国外DNS解析。
 # 每行一个域名，例如：
@@ -929,7 +929,7 @@ adsense.com
 adskcloud.com
 adskcloud.net
 adskeng.net
-adskengineering.nedtv.com.tw
+adskengineering.net
 adskengpp.net
 adskengpr.net
 adtcc.com
@@ -2071,7 +2071,7 @@ appledaily.com.tw
 appledaily.hk
 appledarwin.com
 appledarwin.net
-appledes.com
+appleenews.com
 appleexpo.eu
 appleexpo.info
 applefilmaker.com
@@ -7904,7 +7904,6 @@ enematube.com
 energobank.ru
 energotransbank.com
 energystarbuildings.com
-enews.com
 enewstree.com
 enf-cmnf.com
 enfa.co.id
@@ -17878,7 +17877,6 @@ nskbl.ru
 nsloon.com
 nspk.ru
 nstc.org.tw
-nt000webhost.com
 ntc.party
 ntd.com
 ntd.tv
@@ -18863,6 +18861,7 @@ paysitesreviews.net
 paywb.com
 paywb.ru
 payypal.com
+payzonaecom.com
 pbabes.com
 pbjar1205.pro
 pbs.org
@@ -21936,7 +21935,6 @@ slideshare.net
 slidesharecdn.com
 sling.com
 slinginternational.com
-slit
 slobodnaevropa.mk
 slotbitches.com
 slutload.com
