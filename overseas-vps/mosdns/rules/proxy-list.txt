@@ -4797,6 +4797,9 @@ bybit-global.com
 bybit.biz
 bybit.cloud
 bybit.com
+bybit.eu
+bybit.kz
+bybit.org
 bybitglobal.com
 bycbe.com
 bycsi.com
@@ -5899,6 +5902,7 @@ compass-system.com
 compass-systems.com
 compass.is
 compileheart.com
+complex.com
 componentkit.org
 compose-spec.io
 compresspdf.new
@@ -8836,7 +8840,9 @@ fetishshrine.com
 fetlife.com
 ff.im
 ffacebook.com
+ffbbbdc6d3c353211fe2ba39c9f744cd.com
 ffddff.com
+ffe390afd658c19dcbf707e0597b846d.de
 fffdm.com
 fffucked.com
 fflick.com
@@ -14001,7 +14007,7 @@ javlibrary.tv
 javmenu.com
 javmix.me
 javmix.tv
-javmobile.mobiapplecensorship.com
+javmobile.mobi
 javmobile.net
 javmodel.com
 javmost.com
@@ -23205,6 +23211,7 @@ theav.cc
 theav.xyz
 thebanker.com
 thebankerdatabase.com
+thebapplecensorship.com
 thebayuk.com
 thebcomplex.com
 thebeatsbydre.com
@@ -26030,6 +26037,7 @@ wsjmediakit.com
 wsjplus.com
 wsjshop.com
 wsjwine.com
+wsot2022.com
 wtfpass.com
 wtfpeople.com
 wtmobile.com
