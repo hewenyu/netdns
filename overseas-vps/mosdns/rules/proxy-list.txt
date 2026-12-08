@@ -1,4 +1,4 @@
-# another-proxy.net applecensorship.com
+# another-proxy.net 000webhost.com
 # example-proxy.com
 # 在此文件中添加的域名将会被优先匹配，并强制通过国外DNS解析。
 # 每行一个域名，例如：
@@ -929,7 +929,7 @@ adsense.com
 adskcloud.com
 adskcloud.net
 adskeng.net
-adskengineering.ne000webhost.com
+adskengineering.net
 adskengpp.net
 adskengpr.net
 adtcc.com
@@ -2071,6 +2071,7 @@ appledaily.com.tw
 appledaily.hk
 appledarwin.com
 appledarwin.net
+appleenews.com
 appleexpo.eu
 appleexpo.info
 applefilmaker.com
@@ -2099,7 +2100,6 @@ appleiphonecell.com
 appleipodsettlement.com
 appleiservices.com
 applelink.com
-applem
 applemagickeyboard.com
 applemalaysia.com.my
 applemasters.info
@@ -4056,7 +4056,6 @@ bmw-me.com
 bmw-military-sales.com
 bmw-motorcycle.com
 bmw-motorcycles.vn
-bmw-motordtv.com.tw
 bmw-motorrad-abudhabi.com
 bmw-motorrad-authorities.com
 bmw-motorrad-dubai.com
@@ -4072,6 +4071,7 @@ bmw-motorrad.bo
 bmw-motorrad.ca
 bmw-motorrad.ch
 bmw-motorrad.cl
+bmw-motorrad.co
 bmw-motorrad.co.id
 bmw-motorrad.co.kr
 bmw-motorrad.co.nz
@@ -5210,7 +5210,7 @@ cecc.gov
 ceicdata.com
 celebforum.co
 celebgramme.com
-celebmaom
+celebmasta.live
 celebritygay.com
 celebritymoviearchive.com
 celebritynakeds.com
@@ -6032,7 +6032,6 @@ cpz.to
 cq99.us
 crabporn.com
 crackle.com
-crackle.cot
 craftifyx.com
 craigslist.org
 crankplayer.com
@@ -17904,7 +17903,6 @@ ntdtv.se
 ntdtvla.com
 ntdvideo.tw
 ntdvn.com
-ntenews.com
 nthlink.com
 ntl.fyi
 ntnews.com.au
@@ -22402,7 +22400,6 @@ sstmlt.net
 ssttest.net
 ssx3.com
 st.com
-sta.live
 stackage.org
 stackapps.com
 stackauth.com
@@ -23380,7 +23377,6 @@ thirdmill.org
 thirdns.de
 thirdweb.com
 thisav.com
-thisav.crad.co
 thisisgame.com
 thisismoney.co.uk
 thisispolaris.com
