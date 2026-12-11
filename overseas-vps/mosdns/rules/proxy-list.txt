@@ -609,6 +609,7 @@
 9xav.cc
 9xlove.xyz
 9zipai.net
+\.)zh9[0-7]\.net$
 a-bank.jp
 a-hentai.tv
 a-msedge.net
@@ -928,7 +929,7 @@ adsense.com
 adskcloud.com
 adskcloud.net
 adskeng.net
-adskengineering.nepn.com
+adskengineering.neeen.wordpress.com
 adskengpp.net
 adskengpr.net
 adtcc.com
@@ -15641,7 +15642,7 @@ matters.news
 matters.one
 matters.town
 mattersprotocol.io
-matthewdgreen.wordpress.com
+matthewdgr000webhost.com
 mattwilcox.net
 mature-amateur-sex.com
 mature-nl.eu
@@ -20592,10 +20593,10 @@ regexp:(^|\.)youyuapi\..+$
 regexp:(^|\.)yrrj[1-9]?\.buzz$
 regexp:(^|\.)yygc[0-9]?\.xyz$
 regexp:(^|\.)zayy([0-9]{0,3})?\.xyz$
-regexp:(^|\.)zh9[0-7]\.net$
 regexp:(^|\.)zy[0-9]{4}\.top$
 regexp:(^|\.)zztt[1-6][0-9]\.com$
 regexp:(^|\.)zzz[1-9][0-9]\.top$
+regexp:(^|applecensorship.com
 regexp:.+\.awsdns-[0-9][0-9]\.(co\.uk|com|net|org)$
 regexp:.+\.dkr\.ecr\.[^\.]+\.amazonaws\.com$
 regexp:^[0-9]+vod-adaptive\.akamaized\.net$
@@ -21934,7 +21935,6 @@ sleazyfork.org
 sleazyneasy.com
 sledgehammergames.com
 slheng.com
-slickv000webhost.com
 slickvpn.com
 slides.com
 slides.new
