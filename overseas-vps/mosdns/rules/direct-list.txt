@@ -1,4 +1,4 @@
-# another-direct.net full:265.com
+# another-direct.net full:a1.mzstatic.com
 # example-direct.com
 # 在此文件中添加的域名将会被优先匹配，并强制通过国内DNS解析。
 # 每行一个域名，例如：
@@ -51730,7 +51730,6 @@ jiefanglinli.net
 jiefu.com
 jiefu.net
 jiefuku.com
-jiefull:a1.mzstatic.com
 jiegames.com
 jiege.pro
 jiegeng.com
@@ -51770,6 +51769,7 @@ jiemeng8.com
 jiemengjia.com
 jiement.com
 jiemian.com
+jiemin.com
 jiemo.net
 jiemodui.com
 jiemoselect.com
@@ -63512,7 +63512,6 @@ mimomim.com
 mimoprint.com
 mimouse.net
 mimvp.com
-min.com
 minapp.com
 minapp.xin
 mincdn.com
@@ -68487,6 +68486,7 @@ olymtech.com
 olymvax.com
 olys88.com
 olzz.com
+om
 omacloud.com
 omarea.com
 omarte.com
@@ -105212,7 +105212,7 @@ zhengpengbo.com
 zhengpic.com
 zhengqi100.com
 zhengqingsong.com
-zhengruioi.com
+zhengruioi.cfull:265.com
 zhengtaidianlan.com
 zhengte.net
 zhengtongcloud.com
