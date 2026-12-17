@@ -3,6 +3,7 @@
 # 在此文件中添加的域名将会被优先匹配，并强制通过国外DNS解析。
 # 每行一个域名，例如：
 # 自定义强制代理域名列表
+000webhost.com
 01.org
 02weqj32.com
 04647.club
@@ -303,8 +304,8 @@
 3dadultgames.net
 3danimeworld.com
 3ddecember.com
+3december.com
 3decemberonline.com
-3dectw
 3devilattack.net
 3dfuckhouse.com
 3dhentai.tv
@@ -928,7 +929,7 @@ adsense.com
 adskcloud.com
 adskcloud.net
 adskeng.net
-adskengineering.ne.org
+adskengineering.net
 adskengpp.net
 adskengpr.net
 adtcc.com
@@ -1760,7 +1761,7 @@ animalzoosex.me
 animary.jp
 anime-pictures.net
 anime-tube.pw
-animedao-tv.com
+animedapplecensorship.com
 animegal.net
 animehentaihub.com
 animeidhentai.com
@@ -1819,6 +1820,7 @@ anyshemale.com
 anythingllm.com
 anyxxx.me
 anyxxx.pro
+ao-tv.com
 ao3.org
 aoaou.iillii.net
 aobo.com.au
@@ -17887,7 +17889,6 @@ nsimg.net
 nskbl.ru
 nsloon.com
 nspk.ru
-nstc.org.000webhost.com
 nstc.org.tw
 ntc.party
 ntd.com
@@ -21941,7 +21942,6 @@ slbank.ru
 slc.tl
 sldolls.com
 sleazyfork.org
-sleazyforkember.com
 sleazyneasy.com
 sledgehammergames.com
 slheng.com
@@ -22895,7 +22895,6 @@ syzbj36.xyz
 szabadeuropa.hu
 szcheapmonsterheadphones.com
 szexvideo.top
-t
 t-access.ru
 t-bank-app.ru
 t-bank-app.su
