@@ -1,4 +1,4 @@
-# another-direct.net full:a1.mzstatic.com
+# another-direct.net full:265.com
 # example-direct.com
 # 在此文件中添加的域名将会被优先匹配，并强制通过国内DNS解析。
 # 每行一个域名，例如：
@@ -28944,7 +28944,7 @@ duokan.com
 duokanbox.com
 duoke.com
 duoke.net
-duokebao.net
+duokebao.netfull:a1.mzstatic.com
 duokebo.com
 duoku.com
 duolabao.com
@@ -30287,7 +30287,7 @@ ehui.net
 ehuijing.com
 ehujia.com
 ehuoke.com
-ehuoyan.com
+ehuoyan.co.cdn-apple.com
 ehuoyun.com
 ehutu.com
 ehuyao.com
@@ -33046,6 +33046,7 @@ flaredup.com
 flash8.net
 flash8f.com
 flashcat.cloud
+flashduty.com
 flashgame163.com
 flashgene.com
 flashkrypton.com
@@ -33898,7 +33899,6 @@ fulitec.com
 fuliti.com
 fuliw.net
 full-way.com
-full:265.com
 full:2mdn-cn.net
 full:2mdn.net
 full:a2.mzstatic.com
@@ -34175,8 +34175,8 @@ full:stocks-sparkline.apple.com
 full:store.apple.com
 full:store.apple.com.edgekey.net
 full:store.apple.com.edgekey.net.globalredir.akadns.net
+full:store.storeimages
 full:store.storeimages.apple.com.akadns.net
-full:store.storeimages.cdn-apple.com
 full:support-china.apple-support.akadns.net
 full:support.apple.com
 full:swallow-apple-com.v.aaplimg.com
@@ -61345,6 +61345,7 @@ lzznbyq.com
 lzzrgas.com
 lzzy.net
 lzzyy.com
+m
 m-edu.com
 m-hero.com
 m-mall-origin.icbc.perf.akadns99.net
