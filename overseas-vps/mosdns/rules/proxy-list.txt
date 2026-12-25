@@ -3671,6 +3671,7 @@ binance.us
 binance.vision
 binanceapi.com
 binancecnt.com
+binancefuture.com
 binanceru.net
 binancezh.be
 binancezh.biz
@@ -6646,6 +6647,7 @@ delltechcenter.com
 delltechnologies.com
 delltechnologiescapital.com
 delltechnologiesworld.com
+delta-dubbing.online
 deltacredit.ru
 deluxe.com.hk
 delvenetworks.com
@@ -19967,6 +19969,7 @@ redditmedia.com
 redditspace.com
 redditstatic.com
 redditstatus.com
+reddituploads.com
 redfaptube.com
 redgifs.com
 redhat.com
@@ -24188,6 +24191,7 @@ ventureswell.com
 veporn.com
 vepornhd.club
 veporno.net
+vercel-analytics.com
 vercel-dns.com
 vercel-insights.com
 vercel-status.com
@@ -24197,6 +24201,7 @@ vercel.blog
 vercel.com
 vercel.dev
 vercel.events
+vercel.link
 vercel.live
 vercel.pub
 vercel.sh
@@ -25238,6 +25243,7 @@ welcomix.com
 weldberies.ru
 weldberres.ru
 weldberric.ru
+welib.gl
 wellberes.ru
 wellberies.ru
 wellfuckedwife.com
