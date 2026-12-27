@@ -1,4 +1,4 @@
-# another-proxy.net applecensorship.com
+# another-proxy.net 000webhost.com
 # example-proxy.com
 # 在此文件中添加的域名将会被优先匹配，并强制通过国外DNS解析。
 # 每行一个域名，例如：
@@ -930,7 +930,7 @@ ads-pixiv.net
 ads-twitter.com
 adsadvisor.io
 adsense.com
-adsensecol.tw
+adsensecustomsearchads.com
 adsenseformobileapps.com
 adsgram.ai
 adskcloud.com
@@ -17266,7 +17266,6 @@ nikke-fr.com
 nikke-jp.com
 nikke-kr.com
 nikke-sea.com
-nikke.hotco000webhost.com
 nikke.hotcool.tw
 nikkei-cnbc.co.jp
 nikkei.co.jp
@@ -23998,7 +23997,6 @@ usma.edu
 usno.navy.mil
 usocial.pro
 ustibetcommittee.org
-ustomsearchads.com
 ustream.tv
 usvimosquito.com
 usvimosquitoproject.com
