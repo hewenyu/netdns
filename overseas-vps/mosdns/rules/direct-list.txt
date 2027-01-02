@@ -1,8 +1,9 @@
-# another-direct.net 0.zone
+# another-direct.net full:a1.mzstatic.com
 # example-direct.com
 # 在此文件中添加的域名将会被优先匹配，并强制通过国内DNS解析。
 # 每行一个域名，例如：
 # 自定义强制直连域名列表
+0.zone
 00.net
 000.link
 000000.net
@@ -731,13 +732,13 @@
 0792lsly.com
 0792u.com
 0793.tv
-0794zp.com
 0797auto.com
 0797ayzp.com
 0797rs.com
 0797zz.com
 0798.cc
 0799z.com
+079full:265.com
 07bmss01426.xin
 07cn.com
 07cn.net
@@ -4380,6 +4381,7 @@
 4ye.cc
 4yt.net
 4yx.com
+4zp.com
 4zt.com
 5-link.com
 5.biz
@@ -34061,10 +34063,8 @@ fulitec.com
 fuliti.com
 fuliw.net
 full-way.com
-full:265.com
 full:2mdn-cn.net
 full:2mdn.net
-full:a1.mzstatic.com
 full:a2.mzstatic.com
 full:a3.mzstatic.com
 full:a4.mzstatic.com
